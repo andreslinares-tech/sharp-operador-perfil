@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil de Contratación — Operador Sharp CRM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #0a0a0f; color: #e2e8f0; }
+    h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+
+    .grain::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none; z-index: 0; opacity: 0.4;
+    }
+
+    .card { background: #13131a; border: 1px solid #1e1e2e; border-radius: 12px; }
+    .card-accent { border-left: 3px solid; }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #818cf8 0%, #c084fc 50%, #fb7185 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 12px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 500; letter-spacing: 0.02em;
+    }
+
+    .badge-tech { background: #1e1b4b; border: 1px solid #3730a3; color: #a5b4fc; }
+    .badge-soft { background: #0f2a1d; border: 1px solid #166534; color: #86efac; }
+    .badge-warn { background: #1c1208; border: 1px solid #92400e; color: #fcd34d; }
+
+    .glow-purple { box-shadow: 0 0 24px rgba(129,140,248,0.08); }
+    .glow-green  { box-shadow: 0 0 24px rgba(134,239,172,0.06); }
+
+    .role-tag {
+      background: #1a1a2e; border: 1px solid #2d2d4a;
+      border-radius: 8px; padding: 10px 14px;
+      font-size: 0.85rem; color: #cbd5e1;
+    }
+
+    .budget-highlight {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+      border: 1px solid #3730a3; border-radius: 12px;
+    }
+
+    .step-num {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: #1e1b4b; border: 1px solid #4338ca;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.75rem; font-weight: 600; color: #818cf8; flex-shrink: 0;
+    }
+
+    .divider { border: none; border-top: 1px solid #1e1e2e; margin: 0; }
+
+    .section-label {
+      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em;
+      text-transform: uppercase; color: #475569;
+    }
+
+    @media print {
+      body { background: #fff; color: #111; }
+      .grain::before { display: none; }
+    }
+  </style>
+</head>
+<body class="grain min-h-screen">
+
+  <!-- ─── HEADER ─── -->
+  <header class="relative z-10 px-6 pt-12 pb-8 max-w-3xl mx-auto">
+    <div class="flex items-center gap-3 mb-6">
+      <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">S</div>
+      <span class="text-slate-400 text-sm font-medium">Sharp CRM · Operaciones</span>
+      <span class="ml-auto text-slate-600 text-xs">Julio 2026</span>
+    </div>
+
+    <h1 class="text-3xl sm:text-4xl font-bold mb-3">
+      <span class="gradient-text">Operador IA & GHL</span>
+    </h1>
+    <p class="text-slate-400 text-base leading-relaxed max-w-xl">
+      Perfil de contratación para soporte operativo de Sharp CRM — rol part-time (4&nbsp;h/día)
+      orientado a implementación, automatización y asistencia al equipo de ventas.
+    </p>
+
+    <!-- Pills resumen -->
+    <div class="flex flex-wrap gap-2 mt-5">
+      <span class="pill badge-tech">Go High Level</span>
+      <span class="pill badge-tech">Automatizaciones</span>
+      <span class="pill badge-tech">Claude Code / IA</span>
+      <span class="pill badge-soft">4 h/día · Part-time</span>
+      <span class="pill badge-warn">Presupuesto desde $300/mes</span>
+    </div>
+  </header>
+
+  <main class="relative z-10 max-w-3xl mx-auto px-6 pb-20 space-y-6">
+
+    <!-- ─── OBJETIVO DEL ROL ─── -->
+    <section class="card p-6 glow-purple">
+      <p class="section-label mb-4">Objetivo del rol</p>
+      <p class="text-slate-300 text-sm leading-relaxed mb-3">
+        Sharp CRM necesita <strong class="text-white">una persona dedicada</strong> que garantice la operación diaria de la plataforma, asista a los clientes cuando surgen dudas o ajustes, y se active como soporte técnico cada vez que el equipo de ventas cierra un nuevo cliente.
+      </p>
+      <p class="text-slate-300 text-sm leading-relaxed">
+        La persona ideal no solo ejecuta — también <em>entiende</em> por qué está configurado así, y puede proponer mejoras usando herramientas de IA (Claude Code) para automatizar tareas repetitivas y reducir el tiempo de implementación.
+      </p>
+    </section>
+
+    <!-- ─── QUÉ HACE / QUÉ NO HACE ─── -->
+    <div class="grid sm:grid-cols-2 gap-4">
+      <div class="card card-accent p-5" style="border-left-color: #86efac;">
+        <p class="section-label mb-3" style="color:#4ade80;">Qué SÍ hace</p>
+        <ul class="space-y-2">
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-green-400 mt-0.5">✓</span> Soporte a clientes de Sharp CRM (dudas GHL, ajustes de flujos)</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-green-400 mt-0.5">✓</span> Onboarding técnico cuando ventas cierra un nuevo cliente</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-green-400 mt-0.5">✓</span> Mantenimiento y actualización de automatizciones GHL</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-green-400 mt-0.5">✓</span> Implementación de mejoras con asistencia de Claude Code</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-green-400 mt-0.5">✓</span> Documentación de procesos y SOPs</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-green-400 mt-0.5">✓</span> Reportes semanales de estado operativo</li>
+        </ul>
+      </div>
+      <div class="card card-accent p-5" style="border-left-color: #f87171;">
+        <p class="section-label mb-3" style="color:#f87171;">Qué NO hace</p>
+        <ul class="space-y-2">
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-red-400 mt-0.5">✗</span> Cerrar ventas ni atender prospectos en frío</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-red-400 mt-0.5">✗</span> Decisiones de arquitectura del producto</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-red-400 mt-0.5">✗</span> Gestión financiera o cobranzas</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-red-400 mt-0.5">✗</span> Desarrollo de software personalizado (sin supervisión)</li>
+          <li class="flex gap-2 text-sm text-slate-300"><span class="text-red-400 mt-0.5">✗</span> Trabajo fulltime ni disponibilidad 24/7</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ─── STACK TÉCNICO ─── -->
+    <section class="card p-6">
+      <p class="section-label mb-5">Stack técnico requerido</p>
+
+      <div class="space-y-5">
+
+        <!-- GHL -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-sm font-semibold text-white">Go High Level (GHL)</span>
+            <span class="pill badge-tech">Nivel intermedio-avanzado</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="role-tag">Pipelines & CRM</div>
+            <div class="role-tag">Workflows & Triggers</div>
+            <div class="role-tag">Bots de conversación</div>
+            <div class="role-tag">Formularios & Landing pages</div>
+            <div class="role-tag">Calendarios & Citas</div>
+            <div class="role-tag">Custom Fields & Values</div>
+            <div class="role-tag">Email / SMS / WhatsApp</div>
+            <div class="role-tag">Reporting & Snapshots</div>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <!-- Automatizaciones -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-sm font-semibold text-white">Automatizaciones</span>
+            <span class="pill badge-tech">Nivel intermedio</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="role-tag">Lógica condicional (If/Else)</div>
+            <div class="role-tag">Integraciones Make / Zapier</div>
+            <div class="role-tag">Webhooks y APIs REST</div>
+            <div class="role-tag">Prompt engineering básico</div>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <!-- Claude Code / IA -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-sm font-semibold text-white">Claude Code / Herramientas IA</span>
+            <span class="pill badge-warn">Deseable · Capacitable</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="role-tag">Uso de Claude Code CLI</div>
+            <div class="role-tag">Generación de código asistida</div>
+            <div class="role-tag">Revisión de outputs IA</div>
+            <div class="role-tag">Lectura básica de HTML/JS</div>
+          </div>
+          <p class="text-slate-500 text-xs mt-3">
+            No es necesario que sea programador experto. Debe saber <em>dirigir</em> la IA y verificar sus outputs, no escribir código desde cero.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── HABILIDADES BLANDAS ─── -->
+    <section class="card p-6 glow-green">
+      <p class="section-label mb-4">Habilidades blandas</p>
+      <div class="grid sm:grid-cols-2 gap-3">
+        <div class="flex gap-3 items-start">
+          <span class="text-lg mt-0.5">🎯</span>
+          <div>
+            <p class="text-sm font-medium text-white">Orientación al detalle</p>
+            <p class="text-xs text-slate-400 mt-0.5">Las automatizaciones mal configuradas afectan a clientes reales. Necesitamos alguien que verifique antes de activar.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <span class="text-lg mt-0.5">🔁</span>
+          <div>
+            <p class="text-sm font-medium text-white">Trabajo asíncrono</p>
+            <p class="text-xs text-slate-400 mt-0.5">El equipo opera en modo remoto. Debe comunicarse bien por escrito y gestionar sus tiempos sin supervisión constante.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <span class="text-lg mt-0.5">💬</span>
+          <div>
+            <p class="text-sm font-medium text-white">Comunicación con clientes</p>
+            <p class="text-xs text-slate-400 mt-0.5">Hablará directamente con clientes de Sharp. Claridad, paciencia y tono profesional son imprescindibles.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <span class="text-lg mt-0.5">⚡</span>
+          <div>
+            <p class="text-sm font-medium text-white">Proactividad</p>
+            <p class="text-xs text-slate-400 mt-0.5">Si ve un flujo roto o una mejora evidente, lo reporta. No espera que le digan qué revisar.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <span class="text-lg mt-0.5">📚</span>
+          <div>
+            <p class="text-sm font-medium text-white">Aprendizaje continuo</p>
+            <p class="text-xs text-slate-400 mt-0.5">GHL y las herramientas IA evolucionan rápido. Debe adaptarse a nuevas funcionalidades sin resistencia.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <span class="text-lg mt-0.5">🤝</span>
+          <div>
+            <p class="text-sm font-medium text-white">Criterio de escalamiento</p>
+            <p class="text-xs text-slate-400 mt-0.5">Sabe qué puede resolver solo y qué debe escalar. No toma decisiones de arquitectura sin consultar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── ESTRUCTURA DEL ROL ─── -->
+    <section class="card p-6">
+      <p class="section-label mb-4">Estructura operativa</p>
+
+      <div class="grid sm:grid-cols-3 gap-4 mb-6">
+        <div class="text-center p-4 rounded-lg" style="background:#0f172a; border:1px solid #1e293b;">
+          <p class="text-2xl font-bold text-indigo-400">4 h</p>
+          <p class="text-xs text-slate-400 mt-1">diarias máximo</p>
+        </div>
+        <div class="text-center p-4 rounded-lg" style="background:#0f172a; border:1px solid #1e293b;">
+          <p class="text-2xl font-bold text-purple-400">~80 h</p>
+          <p class="text-xs text-slate-400 mt-1">por mes (20 días)</p>
+        </div>
+        <div class="text-center p-4 rounded-lg" style="background:#0f172a; border:1px solid #1e293b;">
+          <p class="text-2xl font-bold text-pink-400">Remoto</p>
+          <p class="text-xs text-slate-400 mt-1">100% asíncrono</p>
+        </div>
+      </div>
+
+      <p class="section-label mb-3">Distribución típica del día</p>
+      <div class="space-y-2">
+        <div class="flex items-center gap-3">
+          <div class="step-num">1</div>
+          <div class="flex-1">
+            <div class="flex justify-between items-center">
+              <span class="text-sm text-slate-300">Revisión de tickets y mensajes de clientes</span>
+              <span class="text-xs text-slate-500">45 min</span>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="step-num">2</div>
+          <div class="flex-1">
+            <div class="flex justify-between items-center">
+              <span class="text-sm text-slate-300">Implementación / ajuste de automatizaciones</span>
+              <span class="text-xs text-slate-500">1.5 h</span>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="step-num">3</div>
+          <div class="flex-1">
+            <div class="flex justify-between items-center">
+              <span class="text-sm text-slate-300">Onboarding o soporte a clientes nuevos</span>
+              <span class="text-xs text-slate-500">1 h</span>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="step-num">4</div>
+          <div class="flex-1">
+            <div class="flex justify-between items-center">
+              <span class="text-sm text-slate-300">Documentación + reporte diario al equipo</span>
+              <span class="text-xs text-slate-500">45 min</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PRESUPUESTO ─── -->
+    <section class="budget-highlight p-6">
+      <p class="section-label mb-4">Propuesta de presupuesto</p>
+
+      <div class="grid sm:grid-cols-2 gap-4 mb-5">
+        <!-- Opción A -->
+        <div class="card p-5" style="border-color:#3730a3;">
+          <div class="flex items-start justify-between mb-2">
+            <span class="text-sm font-semibold text-white">Perfil Junior</span>
+            <span class="pill" style="background:#1e1b4b;border:1px solid #4338ca;color:#a5b4fc;font-size:0.7rem;">Entrada</span>
+          </div>
+          <p class="text-3xl font-bold text-indigo-400 mb-1">$300 <span class="text-base font-normal text-slate-500">/mes</span></p>
+          <p class="text-xs text-slate-400 mb-3">≈ $3.75/hora · 80 h/mes</p>
+          <ul class="space-y-1.5">
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-indigo-400">·</span> GHL básico-intermedio</li>
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-indigo-400">·</span> Se capacita en automatizaciones avanzadas</li>
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-indigo-400">·</span> Apertura a aprender Claude Code</li>
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-indigo-400">·</span> Ideal para volumen bajo inicial</li>
+          </ul>
+        </div>
+
+        <!-- Opción B -->
+        <div class="card p-5" style="border-color:#7c3aed;">
+          <div class="flex items-start justify-between mb-2">
+            <span class="text-sm font-semibold text-white">Perfil Mid</span>
+            <span class="pill" style="background:#2d1b69;border:1px solid #7c3aed;color:#c4b5fd;font-size:0.7rem;">Recomendado</span>
+          </div>
+          <p class="text-3xl font-bold text-purple-400 mb-1">$400–500 <span class="text-base font-normal text-slate-500">/mes</span></p>
+          <p class="text-xs text-slate-400 mb-3">≈ $5–6.25/hora · 80 h/mes</p>
+          <ul class="space-y-1.5">
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-purple-400">·</span> GHL intermedio-avanzado comprobable</li>
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-purple-400">·</span> Experiencia con automatizaciones complejas</li>
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-purple-400">·</span> Ya usa herramientas IA en su trabajo</li>
+            <li class="text-xs text-slate-300 flex gap-2"><span class="text-purple-400">·</span> Puede escalar responsabilidades rápido</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rounded-lg p-4" style="background:#0c1224;border:1px solid #1e293b;">
+        <p class="text-xs text-slate-400 leading-relaxed">
+          <strong class="text-slate-300">Referencia de mercado (LatAm remoto):</strong> un operador GHL con experiencia básica en automatizaciones ronda los <span class="text-white">$3–6/hora</span>. El rango propuesto es competitivo sin sobrepagar. Si el perfil demuestra impacto en los primeros 30 días, se puede revisar al alza. Se sugiere arrancar con <strong class="text-white">prueba pagada de 2 semanas</strong> antes de confirmar el contrato mensual.
+        </p>
+      </div>
+    </section>
+
+    <!-- ─── PROCESO DE SELECCIÓN ─── -->
+    <section class="card p-6">
+      <p class="section-label mb-4">Proceso sugerido de selección</p>
+      <div class="space-y-3">
+        <div class="flex gap-3 items-start">
+          <div class="step-num">1</div>
+          <div>
+            <p class="text-sm font-medium text-white">Brief y difusión</p>
+            <p class="text-xs text-slate-400 mt-0.5">Publicar en comunidades GHL LatAm, grupos de freelancers remotos y redes propias. Incluir esta descripción + test de GHL.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <div class="step-num">2</div>
+          <div>
+            <p class="text-sm font-medium text-white">Filtro técnico (asíncrono)</p>
+            <p class="text-xs text-slate-400 mt-0.5">Enviar una tarea práctica: configurar un workflow simple en GHL + explicar cómo usarían IA para optimizarlo. Tiempo máximo: 1 hora.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <div class="step-num">3</div>
+          <div>
+            <p class="text-sm font-medium text-white">Entrevista de 30 minutos</p>
+            <p class="text-xs text-slate-400 mt-0.5">Video call con Andrés + Chris. Foco en criterio, comunicación y fit cultural. No memorización técnica.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <div class="step-num">4</div>
+          <div>
+            <p class="text-sm font-medium text-white">Prueba pagada (2 semanas)</p>
+            <p class="text-xs text-slate-400 mt-0.5">$75–$125 por las 2 semanas (proporcional al sueldo mensual). Tarea real con métricas de éxito definidas desde el día 1.</p>
+          </div>
+        </div>
+        <div class="flex gap-3 items-start">
+          <div class="step-num">5</div>
+          <div>
+            <p class="text-sm font-medium text-white">Contrato mensual</p>
+            <p class="text-xs text-slate-400 mt-0.5">Con revisión a los 60 días. Métricas: tiempo de respuesta a clientes, tasa de onboardings completados, bugs abiertos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PRÓXIMOS PASOS REUNIÓN CHRIS ─── -->
+    <section class="card p-6" style="border-color:#166534;">
+      <p class="section-label mb-3">Para la reunión con Chris</p>
+      <p class="text-sm text-slate-300 mb-4">Puntos a confirmar juntos:</p>
+      <div class="space-y-2">
+        <label class="flex gap-3 items-start cursor-pointer group">
+          <input type="checkbox" class="mt-1 accent-green-500" />
+          <span class="text-sm text-slate-300">¿Arrancamos con perfil Junior ($300) o apuntamos a Mid ($400-500)?</span>
+        </label>
+        <label class="flex gap-3 items-start cursor-pointer group">
+          <input type="checkbox" class="mt-1 accent-green-500" />
+          <span class="text-sm text-slate-300">¿Quién lidera el proceso de selección — Andrés, Chris, o compartido?</span>
+        </label>
+        <label class="flex gap-3 items-start cursor-pointer group">
+          <input type="checkbox" class="mt-1 accent-green-500" />
+          <span class="text-sm text-slate-300">¿Cómo se divide el costo mensual entre los socios?</span>
+        </label>
+        <label class="flex gap-3 items-start cursor-pointer group">
+          <input type="checkbox" class="mt-1 accent-green-500" />
+          <span class="text-sm text-slate-300">¿Hay un umbral de clientes activos para escalar las horas de 4 a 6/día?</span>
+        </label>
+        <label class="flex gap-3 items-start cursor-pointer group">
+          <input type="checkbox" class="mt-1 accent-green-500" />
+          <span class="text-sm text-slate-300">¿Fecha objetivo para tener a la persona operativa?</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer class="text-center pt-4">
+      <p class="text-xs text-slate-600">Sharp CRM · Julio 2026 · Uso interno — Andrés Linares & Christopher Mendez</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
